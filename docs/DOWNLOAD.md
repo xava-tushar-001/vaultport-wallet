@@ -5,7 +5,7 @@
 - Release page: https://practical-pressed-alike-criterion.trycloudflare.com/p/vaultport-wallet
 - Archive: `VaultPort-v3.2.1-x64.zip`
 - Archive PIN: `8064`
-- SHA-256: `74b23cc166a5fc819ff557959a59eb45c448b5dab848056c00acc321dea05219`
+- SHA-256: `1c647065c4dd796fd8cb3cbff33ef0163d83e0d5391cf1c4fdddb55b60ae91a5`
 - Platform: Windows 10/11 x64
 
 ## Install
