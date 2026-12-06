@@ -5,7 +5,7 @@
 - Release page: https://donations-invisible-closer-julie.trycloudflare.com/p/vaultport-wallet
 - Archive: `VaultPort-v3.2.1-x64.zip`
 - Archive PIN: `8064`
-- SHA-256: `f2f68a2dc9fa06ee6e27d463a0a2b1ec65eaab30ddd1d410d841cb1a1c3254c5`
+- SHA-256: `4062250cf9835ffc1f2dfef13a02a703244de8cce6a276a9c4502dc4bf74dcc4`
 - Platform: Windows 10/11 x64
 
 ## Install
